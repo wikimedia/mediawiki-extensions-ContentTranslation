@@ -253,7 +253,9 @@ class SectionTranslationStore {
 				$row->translation_target_language,
 				$row->translation_start_timestamp,
 				$row->translation_last_updated_timestamp,
-				self::TRANSLATION_STATUSES[ $row->cxsx_translation_status ] ?? $row->translation_status,
+				isset( $row->cxsx_translation_status )
+					? self::TRANSLATION_STATUSES[ $row->cxsx_translation_status ]
+					: $row->translation_status,
 				$row->translation_source_revision_id,
 				$row->cxsx_translation_progress ?? $row->translation_progress,
 				$row->translation_target_title,
