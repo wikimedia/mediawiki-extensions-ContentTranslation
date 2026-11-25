@@ -1,8 +1,0 @@
-dist/
-node_modules/
-build/
-package-lock.json
-.vscode/
-storybook-static/
-tests/e2e
-**/*.snap.js
