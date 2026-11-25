@@ -27,6 +27,17 @@ class SectionTranslationBeforePublishHandler implements SectionTranslationBefore
 			return;
 		}
 
+		// The import runs before the API module checks whether the user may edit the
+		// target page, so check it here, as a save does. For a missing page this also
+		// checks creation. Only import over wikitext pages: the content is saved as
+		// wikitext, and other models (such as site JS) have their own rights.
+		if ( $title->getContentModel() !== CONTENT_MODEL_WIKITEXT ) {
+			return;
+		}
+		if ( !$user->authorizeWrite( 'edit', $title ) ) {
+			return;
+		}
+
 		$pageContent = $this->getPageContent( $title->getPrefixedDBkey(), $language );
 		if ( $pageContent === null ) {
 			return;
