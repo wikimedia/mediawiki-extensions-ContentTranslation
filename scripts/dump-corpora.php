@@ -28,8 +28,8 @@ use MediaWiki\Export\DumpOutput;
 use MediaWiki\Maintenance\Maintenance;
 use MediaWiki\MediaWikiServices;
 use Wikimedia\Rdbms\IConnectionProvider;
-use Wikimedia\Rdbms\IDatabase;
 use Wikimedia\Rdbms\IExpression;
+use Wikimedia\Rdbms\IReadableDatabase;
 use Wikimedia\Rdbms\IResultWrapper;
 use Wikimedia\Rdbms\SelectQueryBuilder;
 
@@ -97,6 +97,10 @@ class CXCorporaDump extends Maintenance {
 		);
 	}
 
+	private function getConnectionProvider(): IConnectionProvider {
+		return $this->getServiceContainer()->getService( 'ContentTranslation.ConnectionProvider' );
+	}
+
 	public function execute() {
 		// Setup and validate configuration
 		$sourceLanguage = $this->getOption( 'source-language', false );
@@ -122,8 +126,7 @@ class CXCorporaDump extends Maintenance {
 		[ $sinkClass, $sinkExtension ] = self::SINK_TYPES[ $sinkType ];
 
 		// Figure out groups (which translation pairs go to which file)
-		/** @var IConnectionProvider $connectionProvider */
-		$connectionProvider = MediaWikiServices::getInstance()->getService( 'ContentTranslation.ConnectionProvider' );
+		$connectionProvider = $this->getConnectionProvider();
 		$db = $connectionProvider->getReplicaDatabase( false, 'vslow' );
 
 		if ( !$splitAt ) {
@@ -187,12 +190,12 @@ class CXCorporaDump extends Maintenance {
 	/**
 	 * Get all the actually existing language pairs with the number of published translations for
 	 * each pair.
-	 * @param IDatabase $db
+	 * @param IReadableDatabase $db
 	 * @param string $sourceLanguage
 	 * @param string $targetLanguage
 	 * @return IResultWrapper
 	 */
-	private static function getLanguagePairs( IDatabase $db, $sourceLanguage, $targetLanguage ) {
+	private static function getLanguagePairs( IReadableDatabase $db, $sourceLanguage, $targetLanguage ) {
 		$publishedCondition = TranslationStore::getPublishedCondition( $db );
 		$pairs = [ [ $sourceLanguage, $targetLanguage ] ];
 		$languageCondition = self::makeLanguageConditions( $db, $pairs );
@@ -214,11 +217,11 @@ class CXCorporaDump extends Maintenance {
 	}
 
 	/**
-	 * @param IDatabase $db
+	 * @param IReadableDatabase $db
 	 * @param array $pairs
 	 * @return array|IExpression
 	 */
-	private static function makeLanguageConditions( IDatabase $db, array $pairs ) {
+	private static function makeLanguageConditions( IReadableDatabase $db, array $pairs ) {
 		$conds = [];
 		foreach ( $pairs as [ $sourceLanguage, $targetLanguage ] ) {
 			$languageCondition = [];
@@ -295,11 +298,11 @@ class CXCorporaDump extends Maintenance {
 	}
 
 	/**
-	 * @param IDatabase $db
+	 * @param IReadableDatabase $db
 	 * @param array $pairs
 	 * @return IResultWrapper
 	 */
-	private static function getTranslations( $db, $pairs ) {
+	private static function getTranslations( IReadableDatabase $db, $pairs ) {
 		$publishedCondition = TranslationStore::getPublishedCondition( $db );
 		$languageCondition = self::makeLanguageConditions( $db, $pairs );
 

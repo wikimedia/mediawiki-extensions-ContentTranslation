@@ -11,7 +11,6 @@ namespace ContentTranslation\Scripts;
 
 use ContentTranslation\Service\ContentCompressionService;
 use MediaWiki\Maintenance\Maintenance;
-use MediaWiki\MediaWikiServices;
 use Wikimedia\Rdbms\IConnectionProvider;
 use Wikimedia\Rdbms\IExpression;
 use Wikimedia\Rdbms\LikeValue;
@@ -57,13 +56,16 @@ class CompressCorporaContent extends Maintenance {
 		);
 	}
 
+	private function getConnectionProvider(): IConnectionProvider {
+		return $this->getServiceContainer()->getService( 'ContentTranslation.ConnectionProvider' );
+	}
+
 	public function execute() {
 		$this->dryRun = !$this->hasOption( 'really' );
 		$sleepSeconds = (int)$this->getOption( 'sleep', 0 );
 		$lang = $this->getServiceContainer()->getLanguageFactory()->getLanguage( 'en' );
 
-		/** @var IConnectionProvider $connectionProvider */
-		$connectionProvider = MediaWikiServices::getInstance()->getService( 'ContentTranslation.ConnectionProvider' );
+		$connectionProvider = $this->getConnectionProvider();
 		$dbr = $connectionProvider->getReplicaDatabase();
 		$dbw = $connectionProvider->getPrimaryDatabase();
 

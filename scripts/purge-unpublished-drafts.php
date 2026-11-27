@@ -19,6 +19,7 @@ use MediaWiki\MediaWikiServices;
 use MediaWiki\WikiMap\WikiMap;
 use stdClass;
 use Wikimedia\Rdbms\IConnectionProvider;
+use Wikimedia\Rdbms\IDatabase;
 use Wikimedia\Rdbms\IReadableDatabase;
 use Wikimedia\Rdbms\IResultWrapper;
 use Wikimedia\Timestamp\ConvertibleTimestamp;
@@ -68,6 +69,10 @@ class PurgeUnpublishedDrafts extends Maintenance {
 		);
 	}
 
+	private function getConnectionProvider(): IConnectionProvider {
+		return $this->getServiceContainer()->getService( 'ContentTranslation.ConnectionProvider' );
+	}
+
 	public function execute() {
 		global $wgDraftMaxAge, $wgContentTranslationTranslateInTarget;
 
@@ -79,9 +84,9 @@ class PurgeUnpublishedDrafts extends Maintenance {
 			throw new InvalidArgumentException( 'Purge days must be an integer' );
 		}
 
-		/** @var IConnectionProvider $connectionProvider */
-		$connectionProvider = MediaWikiServices::getInstance()->getService( 'ContentTranslation.ConnectionProvider' );
+		$connectionProvider = $this->getConnectionProvider();
 		$dbr = $connectionProvider->getReplicaDatabase();
+		$dbw = $connectionProvider->getPrimaryDatabase();
 		$notifyAgeInDays = $this->getOption( 'notify-age-in-days' );
 
 		// Notifications can only be send if the user account exists on the wiki where this
@@ -133,7 +138,7 @@ class PurgeUnpublishedDrafts extends Maintenance {
 			$lastDraft = $this->processDrafts( $draftsIterator, 'cx-continue-translation' );
 
 			if ( $lastDraft ) {
-				$this->logLastNotifiedDraft( $lastDraft );
+				$this->logLastNotifiedDraft( $dbw, $lastDraft );
 			}
 
 			$this->output( "\n\n" );
@@ -307,11 +312,7 @@ class PurgeUnpublishedDrafts extends Maintenance {
 		}
 	}
 
-	private function logLastNotifiedDraft( stdClass $lastDraft ): void {
-		/** @var IConnectionProvider $connectionProvider */
-		$connectionProvider = MediaWikiServices::getInstance()->getService( 'ContentTranslation.ConnectionProvider' );
-		$dbw = $connectionProvider->getPrimaryDatabase();
-
+	private function logLastNotifiedDraft( IDatabase $dbw, stdClass $lastDraft ): void {
 		$dt = new DateTime();
 
 		$values = [
