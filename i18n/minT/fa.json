@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"automatic-translation-special-page-description": "ترجمهٔ خودکار",
@@ -17,7 +18,7 @@
 	"mint-home-experimental-note": "پشتیبانی از ترجمهٔ خودکار، در مرحلهٔ آزمایشی است. [$1 بیشتر بدانید]",
 	"mint-language-selector-title": "زبان‌ها",
 	"mint-language-selector-suggestions-header": "پیشنهادی",
-	"mint-language-selector-all-languages-header": "تمام زبان‌ها",
+	"mint-language-selector-all-languages-header": "همهٔ زبان‌ها",
 	"mint-language-selector-input-placeholder": "انتخاب زبان",
 	"mint-language-selector-no-search-results": "بدون نتیجه",
 	"mint-search-topic-page-header": "جستجوی موضوع",
@@ -50,7 +51,7 @@
 	"ax-article-footer-entrypoint-card-supporting-text": "مطالعهٔ ترجمهٔ خودکار",
 	"ax-article-footer-entrypoint-card-heading": "ترجمه‌های خودکار",
 	"mint-explore-languages-header": "کاوش زبان‌ها",
-	"mint-explore-languages-search-input-placeholder": "تمام زبان‌ها برای این موضوع",
+	"mint-explore-languages-search-input-placeholder": "همهٔ زبان‌ها برای این موضوع",
 	"mint-explore-languages-explanation-banner-title": "کسب اطلاعات بیشتر از زبان‌های دیگر",
 	"mint-explore-languages-explanation-banner-text": "ویرایشگران زبان‌ها مختلف به اشکال مختلفی این موضوع را پوشش داده‌اند.",
 	"mint-explore-languages-language-card-container-title": "زبان‌هایی با بیشترین پوشش پیرامون «$1»",
