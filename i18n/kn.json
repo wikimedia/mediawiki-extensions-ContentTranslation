@@ -79,6 +79,8 @@
 	"cx-campaign-contributionsmenu-mytranslations": "ಅನುವಾದಗಳು",
 	"echo-category-title-cx": "ಅನುವಾದಗಳು",
 	"cx-contributions-link": "ನಿಮ್ಮ ಕಾಣಿಕೆಗಳು",
+	"cx-tools-linter-errors-count": "{{PLURAL:$1|$1 ದೋಷ|$1 ದೋಷಗಳು}}",
+	"cx-tools-linter-learn-more": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
 	"cx-mt-failed": "ಯಂತ್ರ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ",
 	"cx-sx-publisher-review-info-error": "ನಿಮ್ಮ ಅನುವಾದವನ್ನು ಪ್ರಕಟಿಸಲಾಗುವುದಿಲ್ಲ:",
 	"cx-sx-publisher-review-info-learn-more": "ಹೆಚ್ಚು ತಿಳಿ",
