@@ -74,9 +74,11 @@
 	"ax-translation-view-feedback-positive-missing-information": "Roet he deus din titouroù diaes da gavout e lec'h all.",
 	"ax-translation-view-feedback-positive-translation-quality": "Mat a-walc'h eo kalite an droidigezh evit kompren an endalc'hadoù gant fiziañs.",
 	"ax-translation-view-feedback-positive-quick-overview": "Buan e c'hellan kaout ur sell hollek war an danvez.",
+	"ax-translation-view-feedback-positive-technical-aspect": "Elfennoù teknikel evel amzer ar c'hargañ n'o deus ket sparlet hent an deskiñ.",
 	"ax-translation-view-feedback-negative-missing-information": "Gallout a ran kaout titouroù gwelloc'h e lec'h all.",
 	"ax-translation-view-feedback-negative-translation-quality": "N'eo ket mat a-walc'h kalite an droidigezh evit kompren an endalc'hadoù gant fiziañs.",
 	"ax-translation-view-feedback-negative-quick-overview": "Ne c'hellan ket kaout ur sell hollek war an danvez buan.",
+	"ax-translation-view-feedback-negative-technical-aspect": "Elfennoù teknikel evel amzer ar c'hargañ o deus sparlet hent an deskiñ.",
 	"ax-translation-view-feedback-confirm-title": "Evezhiadennoù",
 	"ax-translation-view-feedback-confirm-description": "Trugarez eus ho skoazell ! Gallout a rit reiñ ho soñjoù all diwar-benn an arnod-mañ [https://www.mediawiki.org/wiki/Talk:MinT war bajenn gaozeal ar raktres].",
 	"ax-cx-failed-translation-label": "Treiñ c'hwitet"
