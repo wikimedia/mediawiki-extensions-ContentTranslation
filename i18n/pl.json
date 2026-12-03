@@ -426,7 +426,7 @@
 	"cx-sx-publisher-publish-panel-lead-section-result": "To będzie <strong>pierwsza sekcja nowego artykułu!</strong>",
 	"cx-uls-translate-page-quick-action-label": "Przetłumacz tę stronę",
 	"sx-recent-edit-entrypoint-top-banner-header": "Wnieś wkład z innych języków",
-	"sx-recent-edit-entrypoint-top-banner-content": "Sekcja, {{GENDER:|którą ostatnio edytowałeś|którą ostatnio edytowałaś|która była ostatnio przez Ciebie edytowana}} w języku $1 nie jest dostępna w języku $2. Rozważ przetłumaczenie jej.",
+	"sx-recent-edit-entrypoint-top-banner-content": "{{GENDER:|Sekcja, którą ostatnio edytowałeś,|Sekcja, którą ostatnio edytowałaś,|Ostatnio edytowana przez Ciebie sekcja}} w języku $1 nie jest dostępna w języku $2. Rozważ przetłumaczenie jej.",
 	"sx-recent-edit-entrypoint-invitation-button-label": "Przetłumacz „$1”",
 	"sx-recent-edit-entrypoint-invitation-button-details": "Brakuje {{PLURAL:$1|jednej sekcji|$1 sekcji}} w języku $2",
 	"cx-sx-publisher-captcha-dialog-header-title": "Sprawdzenie, czy nie jesteś robotem",
