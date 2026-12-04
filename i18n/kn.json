@@ -55,7 +55,7 @@
 	"cx-warning-unsaved-translation": "ನೀವು ಉಳಿಸದ ಅನುವಾದಗಳನ್ನು ಹೊಂದಿದ್ದೀರಿ.",
 	"cx-error-page-not-found": "\"$1\" ಪುಟವು $2 ವಿಕಿಪಿಡಿಯಾದಲ್ಲಿ ಸಿಗಲಿಲ್ಲ",
 	"cx-mt-abuse-warning-title": "ನಿಮ್ಮ ಅನುವಾದ $1% ರಷ್ಟು ಬದಲಾವಣೆ ಮಾಡಲಾರದ ಯಾಂತ್ರಿಕ-ಅನುವಾದದ ಪಠ್ಯ {{PLURAL:$1|ಹೊಂದಿದೆ}}",
-	"cx-mt-abuse-warning-text": "ಯಾಂತ್ರಿಕ ಅನುವಾದಗಳನ್ನು ಕೇವಲ ಟೆಂಪ್ಲೇಟ್‌ ಆಗಿ ನೀಡಲಾಗಿದೆ. ನೀವು ವಿಷಯವು ನಿಖರವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಸಹಜವಾಗಿ ಓದಲ್ಪಡುತ್ತದೆಂದು ಖಾತ್ರಿ ಪಡಿಸಿಕೊಳ್ಳಬೇಕು.",
+	"cx-mt-abuse-warning-text": "ಯಾಂತ್ರಿಕ ಅನುವಾದವನ್ನು ಆರಂಭಿಕ ಹಂತವಾಗಿ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ. ವಿಷಯವು ನಿಖರವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಸಹಜವಾಗಿ ಓದಲ್ಪಡುತ್ತದೆಂದು ಖಚಿತಪಡಿಸಿ.\n\nನಿಮ್ಮ ಅನುವಾದವನ್ನು ಇತರ ಸಂಪಾದಕರು ಪರಿಶೀಲಿಸಿದಮೇಲೆ ಅದನ್ನು ಅಳಿಸಿಹಾಕುವ ಸಾಧ್ಯತೆಯಿದೆ.",
 	"cx-publish-captcha-title": "ಸುರಕ್ಷತೆ ಪ್ರಶ್ನೆ",
 	"cx-translation-filter-published-translations": "ಪ್ರಕಟಿತಗೊಂಡವು",
 	"cx-translation-filter-draft-translations": "ಕಾರ್ಯ ಪ್ರಗತಿಯಲ್ಲಿರುವವು",
@@ -84,5 +84,11 @@
 	"cx-mt-failed": "ಯಂತ್ರ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ",
 	"cx-sx-publisher-review-info-error": "ನಿಮ್ಮ ಅನುವಾದವನ್ನು ಪ್ರಕಟಿಸಲಾಗುವುದಿಲ್ಲ:",
 	"cx-sx-publisher-review-info-learn-more": "ಹೆಚ್ಚು ತಿಳಿ",
-	"sx-article-search-language-selector-dialog-title": "ಭಾಷೆಗಳು"
+	"sx-article-search-language-selector-dialog-title": "ಭಾಷೆಗಳು",
+	"cx-sx-suggestions-filters-more-countries": "ಇನ್ನಷ್ಟು ದೇಶಗಳು",
+	"cx-sx-suggestions-filters-tab-all": "ಎಲ್ಲಾ",
+	"cx-sx-suggestions-filters-tab-collections": "ಸಂಗ್ರಹಗಳು",
+	"cx-sx-suggestions-filters-tab-regions": "ಪ್ರದೇಶಗಳು",
+	"cx-sx-suggestions-filters-tab-topics": "ವಿಷಯಗಳು",
+	"cx-sx-suggestions-filter-active-group-label": "ಸಕ್ರಿಯ ಶೋಧಕಗಳು"
 }
