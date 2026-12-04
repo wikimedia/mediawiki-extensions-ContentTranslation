@@ -17,7 +17,8 @@
 			"Protnet",
 			"Spyridon Eftychios Kokotos",
 			"Stam.nikos",
-			"Warudo"
+			"Warudo",
+			"Jimkats"
 		]
 	},
 	"cx": "Μετάφραση σελίδας",
@@ -39,6 +40,7 @@
 	"cx-publish-error-offline": "Αυτήν τη στιγμή είστε εκτός σύνδεσης. Η μετάφρασή σας δεν μπορεί να δημοσιευτεί μέχρι να συνδεθείτε ξανά στο διαδίκτυο.",
 	"cx-publish-button": "Δημοσίευση",
 	"cx-publish-button-publishing": "Γίνεται δημοσίευση...",
+	"cx-publish-permission-warning-link-label": "Μάθετε περισσότερα",
 	"cx-lost-session": "Η σύνοδός σας έχει λήξει",
 	"cx-lost-session-draft": "Η περίοδος σύνδεσής σας έχει λήξει. Οι επεξεργασίες σας δεν μπορούν να αποθηκευτούν εκτός και αν συνδεθείτε ξανά από κάποιο άλλο παράθυρο.",
 	"cx-lost-session-publish": "Η περίοδος σύνδεσής σας έχει λήξει. Δεν μπορείτε να δημοσιεύσετε τη μετάφραση μέχρι να συνδεθείτε ξανά από κάποιο άλλο παράθυρο.",
@@ -429,5 +431,28 @@
 	"cx-sx-translation-work-months-since-started": "{{PLURAL:$1|$1 μήνας|$1 μήνες}}",
 	"cx-sx-translation-work-years-since-started": "{{PLURAL:$1|$1 έτος|$1 έτη}}",
 	"sx-confirm-draft-translation-start-dialog-title": "Συνέχεια μετάφρασης σε κινητό",
-	"sx-confirm-draft-translation-start-dialog-subtitle": "Αυτή η μετάφραση ξεκίνησε σε διαφορετική συσκευή και περιλαμβάνει περιεχόμενα για πολλές ενότητες του λήμματος."
+	"sx-confirm-draft-translation-start-dialog-subtitle": "Αυτή η μετάφραση ξεκίνησε σε διαφορετική συσκευή και περιλαμβάνει περιεχόμενα για πολλές ενότητες του λήμματος.",
+	"cx-unreviewed-translation-dialog-close-button-label": "Κλείσιμο",
+	"cx-unreviewed-translation-dialog-learn-more-link-label": "Μάθετε περισσότερα",
+	"cx-sx-suggestions-filters-tab-all": "Όλα",
+	"cx-sx-suggestions-filters-tab-collections": "Συλλογές",
+	"cx-sx-suggestions-filters-tab-regions": "Περιοχές",
+	"cx-sx-suggestions-filters-tab-topics": "Θέματα",
+	"cx-sx-suggestions-filter-user-edit-label": "Για εσάς",
+	"cx-sx-suggestions-filter-most-popular-label": "Δημοφιλή",
+	"cx-sx-suggestions-filter-page-collection-label": "Όλες οι συλλογές",
+	"cx-sx-suggestions-filter-more-label": "Περισσότερα",
+	"cx-sx-suggestions-filter-active-group-label": "Ενεργά φίλτρα",
+	"cx-sx-suggestions-filter-default-group-label": "Αυτόματα",
+	"cx-sx-suggestions-filter-page-collections-group-label": "Συλλογές",
+	"cx-sx-suggestions-filter-search-results-empty-primary": "Δεν βρέθηκαν αποτελέσματα",
+	"cx-page-collection-dialog-page-suggestions-header": "Νέες σελίδες",
+	"cx-page-collection-dialog-section-suggestions-header": "Νέες ενότητες",
+	"cx-sx-suggestions-filter-collection-group-all-option-label": "Όλες",
+	"cx-sx-present-lead-section-label": "(Κορυφή)",
+	"cx-featured-collection-banner-title": "Προτεραιότητες κοινότητας",
+	"cx-featured-collection-confirmation-banner-title": "Προτεραιότητα κοινότητας",
+	"cx-featured-collection-banner-learn-more": "Μάθετε περισσότερα",
+	"cx-featured-collection-banner-toggle-less": "λιγότερα",
+	"cx-featured-collection-banner-toggle-more": "περισσότερα"
 }
