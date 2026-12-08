@@ -12,7 +12,8 @@
 			"Vikashegde",
 			"Yogesh",
 			"~aanzx",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"cx": "ಪುಟವನ್ನು ಅನುವಾದಿಸಿ",
@@ -63,7 +64,7 @@
 	"cx-selected-source-page-error-page-exists": "ಪುಟ  [$1 ಈಗಾಗಲೇ ಲಭ್ಯವಿದೆ] $2 ನಲ್ಲಿ",
 	"cx-selected-source-page-error-title-in-use": "ಹೊಸ ಪುಟದ ಶೀರ್ಷಿಕೆ [$1 ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ]",
 	"cx-mt-abuse-warning-title": "ನಿಮ್ಮ ಅನುವಾದ $1% ರಷ್ಟು ಬದಲಾವಣೆ ಮಾಡಲಾರದ ಯಾಂತ್ರಿಕ-ಅನುವಾದದ ಪಠ್ಯ {{PLURAL:$1|ಹೊಂದಿದೆ}}",
-	"cx-mt-abuse-warning-text": "ಯಾಂತ್ರಿಕ ಅನುವಾದಗಳನ್ನು ಕೇವಲ ಟೆಂಪ್ಲೇಟ್‌ ಆಗಿ ನೀಡಲಾಗಿದೆ. ನೀವು ವಿಷಯವು ನಿಖರವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಸಹಜವಾಗಿ ಓದಲ್ಪಡುತ್ತದೆಂದು ಖಾತ್ರಿ ಪಡಿಸಿಕೊಳ್ಳಬೇಕು.",
+	"cx-mt-abuse-warning-text": "ಯಾಂತ್ರಿಕ ಅನುವಾದವನ್ನು ಆರಂಭಿಕ ಹಂತವಾಗಿ ಮಾತ್ರ ನೀಡಲಾಗಿದೆ. ವಿಷಯವು ನಿಖರವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಸಹಜವಾಗಿ ಓದಲ್ಪಡುತ್ತದೆಂದು ಖಚಿತಪಡಿಸಿ.\n\nನಿಮ್ಮ ಅನುವಾದವನ್ನು ಇತರ ಸಂಪಾದಕರು ಪರಿಶೀಲಿಸಿದಮೇಲೆ ಅದನ್ನು ಅಳಿಸಿಹಾಕುವ ಸಾಧ್ಯತೆಯಿದೆ.",
 	"cx-publish-captcha-title": "ಸುರಕ್ಷತೆ ಪ್ರಶ್ನೆ",
 	"cx-dashboard-sidebar-stats": "ಅಂಕಿಅಂಶಗಳು",
 	"cx-translation-filter-published-translations": "ಪ್ರಕಟಿತಗೊಂಡವು",
@@ -98,7 +99,11 @@
 	"cx-trend-translations-to": "$1 ಭಾಷೆಗೆ ಅನುವಾದಗಳು",
 	"cx-stats-grouping-title": "{{PLURAL:$1|$1 ಅನುವಾದ|$1 ಅನುವಾದಗಳು}}",
 	"echo-category-title-cx": "ಅನುವಾದಗಳು",
+	"cx-contributions-link": "ನಿಮ್ಮ ಕಾಣಿಕೆಗಳು",
+	"cx-tools-linter-errors-count": "{{PLURAL:$1|$1 ದೋಷ|$1 ದೋಷಗಳು}}",
+	"cx-tools-linter-learn-more": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ",
 	"cx-mt-failed": "ಯಂತ್ರ ಅನುವಾದ ವಿಫಲವಾಗಿದೆ",
 	"cx-sx-publisher-review-info-error": "ನಿಮ್ಮ ಅನುವಾದವನ್ನು ಪ್ರಕಟಿಸಲಾಗುವುದಿಲ್ಲ:",
-	"cx-sx-publisher-review-info-learn-more": "ಹೆಚ್ಚು ತಿಳಿ"
+	"cx-sx-publisher-review-info-learn-more": "ಹೆಚ್ಚು ತಿಳಿ",
+	"sx-article-search-language-selector-dialog-title": "ಭಾಷೆಗಳು"
 }

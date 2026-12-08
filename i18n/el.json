@@ -17,7 +17,8 @@
 			"Protnet",
 			"Spyridon Eftychios Kokotos",
 			"Stam.nikos",
-			"Warudo"
+			"Warudo",
+			"Jimkats"
 		]
 	},
 	"cx": "Μετάφραση σελίδας",
@@ -484,5 +485,11 @@
 	"cx-sx-translation-work-months-since-started": "{{PLURAL:$1|$1 μήνας|$1 μήνες}}",
 	"cx-sx-translation-work-years-since-started": "{{PLURAL:$1|$1 έτος|$1 έτη}}",
 	"sx-confirm-draft-translation-start-dialog-title": "Συνέχεια μετάφρασης σε κινητό",
-	"sx-confirm-draft-translation-start-dialog-subtitle": "Αυτή η μετάφραση ξεκίνησε σε διαφορετική συσκευή και περιλαμβάνει περιεχόμενα για πολλές ενότητες του λήμματος."
+	"sx-confirm-draft-translation-start-dialog-subtitle": "Αυτή η μετάφραση ξεκίνησε σε διαφορετική συσκευή και περιλαμβάνει περιεχόμενα για πολλές ενότητες του λήμματος.",
+	"cx-unreviewed-translation-dialog-close-button-label": "Κλείσιμο",
+	"cx-unreviewed-translation-dialog-learn-more-link-label": "Μάθετε περισσότερα",
+	"cx-sx-suggestions-filter-user-edit-label": "Για εσάς",
+	"cx-sx-suggestions-filter-most-popular-label": "Δημοφιλή",
+	"cx-sx-suggestions-filter-more-label": "Περισσότερα",
+	"cx-sx-suggestions-filter-default-group-label": "Αυτόματα"
 }
