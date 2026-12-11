@@ -132,7 +132,7 @@
 	"apihelp-sxdelete-param-sectiontranslationid": "초안 문단 번역에 연결된 문단 번역 id입니다.",
 	"apihelp-sxdelete-param-translationid": "초안 문단 번역에 연결된 번역 id입니다.",
 	"apihelp-sxdelete-param-sectionid": "초안 문단 번역의 문단 id입니다.",
-	"apihelp-sxdelete-example-1": "지정된 번역 id와 문단 id와 연결된 초안을 삭제합니다.",
+	"apihelp-sxdelete-example-1": "지정된 문단 번역 id를 가진 초안 문단 번역과, 해당 번역 id 및 문단 id에 대한 병렬 말뭉치를 모두 삭제합니다.",
 	"apihelp-cxsplit-summary": "주어진 문서 번역의 번역된 모든 문단에 대해 문단 번역을 생성하고 데이터베이스에 저장합니다",
 	"apihelp-cxsplit-param-translationid": "섹션 번역이 생성될 번역의 ID입니다.",
 	"apierror-cxsplit-anon-user": "\"cxsplit\" API 작업은 익명 사용자에 대해서는 활성화되어 있지 않습니다.",
