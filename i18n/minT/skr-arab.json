@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"automatic-translation-special-page-description": "خودکار ترجمہ",
@@ -14,12 +15,16 @@
 	"mint-language-selector-no-search-results": "کوئی نتیجہ کائنی",
 	"mint-search-topic-page-header": "موضوع کیتے ڳول",
 	"mint-search-topic-page-input-placeholder": "موضوع کیتے ڳول",
+	"mint-search-topic-page-input-aria-label": "MinT ڳول ان پٹ",
+	"mint-search-topic-page-results-container-empty": "کہیں موضوع کیتے ڳولو۔ موضوع دا مواد ہر ٻولی وچ وکھرا تھی سڳدے۔",
 	"mint-confirm-topic-page-header": "خودکار ترجمہ",
+	"mint-confirm-topic-page-go-to-search-button-label": "ٻئے موضوع کیتے ڳولو",
 	"mint-confirm-topic-page-target-article-card-read-article-label": "مضمون پڑھو",
 	"mint-view-translation-page-disclaimer-learn-more-link": "ٻیا سِکھو",
 	"mint-view-translation-page-source-article-link-label": "$1 وچ کھولو",
 	"mint-view-translation-overlay-cx-entrypoint-label": "ترجمہ درست کرو",
 	"mint-view-translation-overlay-feedback-link-label": "فیڈبیک بھیڄو",
+	"mint-explore-languages-search-input-placeholder": "ایں موضوع کیتے ساریاں ٻولیاں",
 	"ax-translation-view-feedback-positive": "جیا",
 	"ax-translation-view-feedback-negative": "کو",
 	"ax-translation-view-feedback-confirm-title": "فیڈ بیک"
