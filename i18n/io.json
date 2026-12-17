@@ -84,6 +84,7 @@
 	"echo-pref-tooltip-cx": "Avizez me pri la tradukuri quin me kreis uzante la traduk utensilo.",
 	"cx-notification-first-translation": "Danko pro vua unesma tradukuro! Verifikez vua kontributaji, e renkontrez plusa pagini por tradukar.",
 	"cx-notification-tenth-translation": "Ni gratulas vu pro vua 10ma tradukuro! Vu divenabas experta tradukero. Durez facar vua bona laboro!",
+	"cx-notification-continue-translation": "Vu komencis tradukar «<strong>$1</strong>» kelka monati ante nun. Voluntez publikigar la tradukuro ante ke ke ol eliminesos automatale pos 1 yaro.",
 	"cx-contributions-link": "Vua kontributadi",
 	"cx-your-translations-link": "{{GENDER:$1|Vua tradukuri}}",
 	"cx-notification-suggestions-available": "Segun {{GENDER:$2|vua}} antea traduko de '''$1''', nova sugestaji esas nun disponebla.",
