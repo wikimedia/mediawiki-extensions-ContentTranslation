@@ -1,89 +1,22 @@
+/*!
+ * Content Translation invitation inside the Universal Language Selector V2
+ * (rewrite) language selector, for articles missing in relevant languages.
+ *
+ * Registers a "missing content languages" entrypoint with the ULS entrypoint
+ * registry. The card itself is rendered by ULS, so this module must stay
+ * lightweight (in particular, it must not depend on Vue), as it is loaded on
+ * page load.
+ *
+ * @copyright See AUTHORS.txt
+ * @license GPL-2.0-or-later
+ */
 const sitematrix = require( './sitematrix.json' );
+const { cdxIconAdd } = require( './icons.json' );
 
 ( function () {
-	let entrypointRendered = false;
+	'use strict';
+
 	const siteMapper = new mw.cx.SiteMapper();
-
-	/**
-	 * @param {string[]} missingRelevantLanguages array of missing frequent language autonyms
-	 * @return {string|null}
-	 */
-	const getSXMissingLanguagesText = ( missingRelevantLanguages ) => {
-		const missingRelevantLanguagesCount = Object.keys( missingRelevantLanguages ).length;
-		if ( missingRelevantLanguagesCount === 1 ) {
-			return mw.message(
-				'cx-uls-relevant-languages-banner-text-single-missing',
-				$.uls.data.getAutonym( missingRelevantLanguages[ 0 ] )
-			).parse();
-		} else {
-			return mw.message(
-				'cx-uls-relevant-languages-banner-text-multiple-missing',
-				$.uls.data.getAutonym( missingRelevantLanguages[ 0 ] ),
-				$.uls.data.getAutonym( missingRelevantLanguages[ 1 ] )
-			).parse();
-		}
-	};
-
-	/**
-	 * @param {string[]} missingRelevantLanguages array of missing frequent language autonyms
-	 * @return {HTMLDivElement}
-	 */
-	const createPanelTextElement = ( missingRelevantLanguages ) => {
-		const missingLanguagesPanelTextElement = document.createElement( 'div' );
-		missingLanguagesPanelTextElement.className = 'cx-uls-relevant-languages-banner__text';
-		missingLanguagesPanelTextElement.innerHTML = getSXMissingLanguagesText( missingRelevantLanguages );
-
-		return missingLanguagesPanelTextElement;
-	};
-
-	/**
-	 * @return {HTMLSpanElement}
-	 */
-	const createArrowIcon = () => {
-		const span = document.createElement( 'span' );
-		span.className = 'cx-uls-relevant-languages-banner__icon mw-ui-icon';
-		return span;
-	};
-
-	/**
-	 * @param {string[]} missingRelevantLanguages array of missing frequent language autonyms
-	 * @param {Object} uls The ULS object
-	 * @return {HTMLDivElement}
-	 */
-	const createMissingLanguagesPanel = ( missingRelevantLanguages, uls ) => {
-		const missingLanguagesPanel = document.createElement( 'div' );
-		const missingLanguagesPanelText = createPanelTextElement( missingRelevantLanguages );
-		const missingLanguagesPanelIcon = createArrowIcon();
-
-		missingLanguagesPanel.className = 'cx-uls-relevant-languages-banner';
-		missingLanguagesPanel.appendChild( missingLanguagesPanelText );
-		missingLanguagesPanel.appendChild( missingLanguagesPanelIcon );
-
-		missingLanguagesPanel.addEventListener( 'click', () => {
-			const Vue = require( 'vue' );
-			const CxUlsEntrypoint = require( './ext.cx.entrypoints.uls.relevantlanguages/CxUlsEntrypoint.vue' );
-			const position = uls.position(), width = uls.$menu.width();
-			uls.hide();
-
-			const panel = document.createElement( 'div' );
-			panel.className = 'cx-uls-entrypoint__panel-container notheme skin-invert';
-			// Copy the positioning from parent ULS Menu
-			Object.keys( position ).forEach( ( property ) => {
-				panel.style[ property ] = position[ property ] + 'px';
-			} );
-			panel.style.width = width + 'px';
-			panel.style.zIndex = uls.$menu.css( 'z-index' );
-			panel.style.position = uls.$menu.css( 'position' );
-			document.body.appendChild( panel );
-
-			Vue.createMwApp( CxUlsEntrypoint, {
-				languages: missingRelevantLanguages,
-				onClose: uls.show.bind( uls )
-			} ).mount( panel );
-		} );
-
-		return missingLanguagesPanel;
-	};
 
 	/**
 	 * @param {string[]} existingLanguages Language codes already present for this article
@@ -143,40 +76,54 @@ const sitematrix = require( './sitematrix.json' );
 		return missingRelevantLanguages;
 	}
 
-	mw.hook( 'mw.uls.compact_language_links.open' ).add(
-		( $trigger ) => {
-			if ( entrypointRendered ) {
-				return;
-			}
-			const uls = $trigger.data( 'uls' );
-			const existingLanguages = Object.keys( uls.languages );
+	const getCXUrlByTargetLanguage = ( targetLanguage ) => {
+		const sourceTitle = mw.config.get( 'wgTitle' );
+		const sourceLanguage = siteMapper.getCurrentWikiLanguageCode();
 
-			if ( !existingLanguages.length ) {
-				return;
-			}
+		return siteMapper.getCXUrl(
+			sourceTitle,
+			'',
+			sourceLanguage,
+			targetLanguage || null,
+			{ campaign: 'ulsmissinglanguages' }
+		);
+	};
 
-			const missingRelevantLanguages = getMissingRelevantLanguages( existingLanguages );
-
-			if ( !missingRelevantLanguages.length ) {
-				return;
-			}
-			// CX ULS relevant missing languages entrypoint:
-			const missingLanguagesPanel = createMissingLanguagesPanel( missingRelevantLanguages, uls );
-			uls.$resultsView.before( missingLanguagesPanel );
-			uls.$languageFilter.on( 'input', ( event ) => {
-				// when user types inside the search input, add ".cx-uls-entrypoint--hidden" class to the
-				// entrypoint banner element the CSS rule that hides the entrypoint when this class is applied,
-				// lives inside CxUlsEntrypoint.vue file
-				if ( event.currentTarget.value ) {
-					missingLanguagesPanel.classList.add( 'cx-uls-entrypoint--hidden' );
-				} else {
-					// when user empties the search input, remove the ".cx-uls-entrypoint--hidden" class (if exists),
-					// so that the entrypoint is visible again.
-					missingLanguagesPanel.classList.remove( 'cx-uls-entrypoint--hidden' );
-				}
-			} );
-			entrypointRendered = true;
+	let cachedMissingRelevantLanguages = null;
+	const getMissingRelevantLanguagesWithCache = ( context ) => {
+		if ( cachedMissingRelevantLanguages ) {
+			return cachedMissingRelevantLanguages;
 		}
-	);
 
+		// mw.uls and $.uls are not declared as dependencies to keep this module
+		// light; ULS loads them before the selector opens. Hide the entrypoint
+		// rather than crash if that ever changes.
+		if ( !mw.uls || !$.uls ) {
+			return [];
+		}
+
+		const existingLanguages = Object.keys( context.languages || {} );
+		const preferredLanguages = context.preferredLanguages || [];
+		cachedMissingRelevantLanguages = getMissingRelevantLanguages( existingLanguages, preferredLanguages );
+
+		return cachedMissingRelevantLanguages;
+	};
+
+	const EntrypointRegistry = require( 'ext.uls.rewrite.entrypoints' );
+	const { ENTRYPOINT_TYPE, ULS_MODE } = EntrypointRegistry;
+
+	EntrypointRegistry.register( ENTRYPOINT_TYPE.MISSING_CONTENT_LANGUAGES, {
+		id: 'cx-missing-languages-recommendation',
+		shouldShow: ( context ) => getMissingRelevantLanguagesWithCache( context ).length,
+		getConfig: ( context ) => {
+			const codes = getMissingRelevantLanguagesWithCache( context );
+
+			return codes.map( ( code ) => ( {
+				// TODO: Replace with direct call to language-data
+				label: $.uls.data.getAutonym( code ),
+				icon: cdxIconAdd,
+				url: getCXUrlByTargetLanguage( code )
+			} ) );
+		}
+	}, ULS_MODE.CONTENT );
 }() );

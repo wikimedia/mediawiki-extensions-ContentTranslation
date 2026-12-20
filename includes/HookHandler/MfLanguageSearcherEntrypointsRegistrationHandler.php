@@ -12,7 +12,7 @@ use MediaWiki\User\User;
 
 /**
  * This class implements a handler for the "BeforePageDisplay" hook, that
- * registers the "ext.cx.entrypoints.languagesearcher.v2" RL module when the
+ * registers the "ext.cx.entrypoints.languagesearcher" RL module when the
  * appropriate conditions are met. The "wgSectionTranslationTargetLanguages"
  * JS variable is also set when the Content Translation entrypoint is enabled.
  *
@@ -88,7 +88,7 @@ class MfLanguageSearcherEntrypointsRegistrationHandler implements BeforePageDisp
 		}
 
 		// Must load eagerly, as the ULS entrypoint registry locks once the selector mounts.
-		$out->addModules( 'ext.cx.entrypoints.languagesearcher.v2' );
+		$out->addModules( 'ext.cx.entrypoints.languagesearcher' );
 
 		// Only set when the CX entrypoint is enabled; its absence is what tells the
 		// module not to offer the Content Translation card.

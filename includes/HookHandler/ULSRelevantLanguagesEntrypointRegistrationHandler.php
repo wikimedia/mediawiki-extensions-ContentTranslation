@@ -6,11 +6,9 @@ namespace ContentTranslation\HookHandler;
 
 use ContentTranslation\PreferenceHelper;
 use MediaWiki\Extension\SiteMatrix\SiteMatrix;
-use MediaWiki\MediaWikiServices;
 use MediaWiki\Output\Hook\BeforePageDisplayHook;
 use MediaWiki\Registration\ExtensionRegistry;
 use MediaWiki\ResourceLoader\Context;
-use MobileContext;
 use UniversalLanguageSelector\Hooks;
 
 class ULSRelevantLanguagesEntrypointRegistrationHandler implements BeforePageDisplayHook {
@@ -20,20 +18,11 @@ class ULSRelevantLanguagesEntrypointRegistrationHandler implements BeforePageDis
 
 	/** @inheritDoc */
 	public function onBeforePageDisplay( $out, $skin ): void {
-		$isMobileView = false;
-		if ( ExtensionRegistry::getInstance()->isLoaded( 'MobileFrontend' ) ) {
-			/** @var MobileContext $mobileContext */
-			$mobileContext = MediaWikiServices::getInstance()->getService( 'MobileFrontend.Context' );
-			$isMobileView = $mobileContext->shouldDisplayMobileView();
+		if ( !Hooks::isLanguageSelectorV2Enabled( $skin, $out->getConfig() ) ) {
+			return;
 		}
 
 		$user = $out->getUser();
-		$isV2Enabled = Hooks::isLanguageSelectorV2Enabled( $skin, $out->getConfig() );
-		// Register the entrypoint module on desktop always, and on mobile only when the ULS rewrite
-		// (ULSv2) is enabled. Skip it on mobile when the rewrite is disabled.
-		if ( $isMobileView && !$isV2Enabled ) {
-			return;
-		}
 
 		// Enable entrypoint only on Wikipedias where Content Translation is enabled and only for users
 		// that have not disabled CX entrypoints
@@ -50,14 +39,8 @@ class ULSRelevantLanguagesEntrypointRegistrationHandler implements BeforePageDis
 			return;
 		}
 
-		if ( $isV2Enabled ) {
-			// Lightweight module without Vue or Codex; the card is rendered by ULS.
-			// Must load eagerly, as the ULS entrypoint registry locks once the V2 selector mounts.
-			$out->addModules( 'ext.cx.entrypoints.ulsrelevantlanguages.v2' );
-			return;
-		}
-
-		// TODO: Remove this module once ULSv2 is enabled everywhere.
+		// Lightweight module without Vue or Codex; the card is rendered by ULS.
+		// Must load eagerly, as the ULS entrypoint registry locks once the V2 selector mounts.
 		$out->addModules( 'ext.cx.entrypoints.ulsrelevantlanguages' );
 	}
 
