@@ -1,11 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"automatic-translation-special-page-description": "خودکار ترجمہ",
+	"automatic-translation-desc": "مواد صفحیاں کیتے [[Special:AutomaticTranslation|خودکار ترجمہ]] ݙیندے۔",
+	"mint-home-header-title": "خودکار ترجمہ",
+	"mint-home-input-placeholder": "موضوع ڳولو",
 	"mint-translation-list-all-languages-option-label": "یکے",
+	"mint-home-info-panel-text": "Wikipedia تے لکھاں موضوع $1 وچ خودکار طور تے ترجمہ تھی سڳدن۔",
 	"mint-home-random-topic-button-label": "رینڈم موضوع",
 	"mint-language-selector-title": "زباناں",
 	"mint-language-selector-suggestions-header": "صلاح ایہ ہے",
@@ -14,10 +19,30 @@
 	"mint-language-selector-no-search-results": "کوئی نتیجہ کائنی",
 	"mint-search-topic-page-header": "موضوع کیتے ڳول",
 	"mint-search-topic-page-input-placeholder": "موضوع کیتے ڳول",
+	"mint-search-topic-page-input-aria-label": "MinT ڳول ان پٹ",
+	"mint-search-topic-page-results-container-empty": "کہیں موضوع کیتے ڳولو۔ موضوع دا مواد ہر ٻولی وچ وکھرا تھی سڳدے۔",
 	"mint-confirm-topic-page-header": "خودکار ترجمہ",
+	"mint-confirm-topic-page-automatic-translation-indicator-text": "خودکار ترجمہ ݙیکھو",
+	"mint-confirm-topic-page-language-selector-explanation": "ترجمہ [$1 $2 وچ Wikipedia توں]۔ جانچو جو اِیہ موضوع {{PLURAL:$3|ٻئی زبان|$3 ٻئی زباناں}} وچ کیویں شامل ہے۔",
+	"mint-confirm-topic-page-go-to-search-button-label": "ٻئے موضوع کیتے ڳولو",
+	"mint-confirm-topic-page-target-article-link-container-header": "$1 وچ تبدیلی کرݨ آلیاں دا لکھیا",
+	"mint-confirm-topic-page-target-article-link-container-details": "اِیہ مضمون انسانی تبدیلی کرݨ آلیاں $1 وچ لکھیا ہے۔ تساں مواد بہتر کرݨ کیتے اونہاں نال رل سڳدے ہیوے۔",
 	"mint-confirm-topic-page-target-article-card-read-article-label": "مضمون پڑھو",
+	"mint-view-translation-page-header": "خودکار ترجمہ",
+	"mint-view-translation-page-disclaimer-header": "خودکار مواد غلط تھی سڳدے",
+	"mint-view-translation-page-disclaimer-body": "ایہ ورقہ مواد دا خودکار ترجمہ ہے جیڑھا اصل $1 وچ لکھیا ڳیا ہا۔",
 	"mint-view-translation-page-disclaimer-learn-more-link": "ٻیا سِکھو",
+	"mint-view-translation-page-target-article-container-header": "ایں موضوع بارے انسانی بݨایا مواد وی موجود ہے",
+	"mint-view-translation-page-target-article-container-details": "موضوع بارے ودھ قابل بھروسہ معلومات گھنݨ کیتے $1 ویکیپیڈیا مدیراں دا مضمون پڑھو۔",
 	"mint-view-translation-page-source-article-link-label": "$1 وچ کھولو",
+	"mint-view-translation-content-translation-entrypoint-title": "خودکار ترجمہ جائزہ گھنو",
+	"mint-view-translation-content-translation-entrypoint-description": "خودکار مواد غلط تھی سڳدا ہے",
+	"mint-view-translation-overlay-header": "خودکار ترجمہ",
+	"mint-view-translation-overlay-source-article-link-label": "$1 وچ ویکیپیڈیا تے پڑھو",
+	"mint-view-translation-overlay-target-article-link-label": "$1 وچ ویکیپیڈیا تے پڑھو",
 	"mint-view-translation-overlay-cx-entrypoint-label": "ترجمہ درست کرو",
-	"mint-view-translation-overlay-feedback-link-label": "فیڈبیک بھیڄو"
+	"mint-view-translation-overlay-share-button-label": "خودکار ترجمہ ونڈو",
+	"mint-view-translation-overlay-feedback-link-label": "فیڈبیک بھیڄو",
+	"ax-article-footer-entrypoint-card-description": "ٻیاں زباناں وچ ٻیا مواد",
+	"ax-article-footer-entrypoint-card-supporting-text": "خودکار ترجمہ پڑھو"
 }
