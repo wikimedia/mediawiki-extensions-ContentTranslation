@@ -110,7 +110,5 @@
 	"cx-sx-publish-summary": "Geskep deur die afdeling \" $1 \" van die bladsy \" $2 \" te vertaal",
 	"cx-suggestion-list-favorites-division": "Vir later",
 	"sx-recent-translation-entrypoint-banner-details": "Help om die inhoud te verbeter",
-	"cx-uls-relevant-languages-banner-text-multiple-missing": "Ontbreek in <span>$1</span>, <span>$2</span> en meer",
-	"cx-uls-relevant-languages-panel-message": "Hierdie bladsy ontbreek in sommige tale wat jy dalk ken. Jy kan dit in minute vertaal!",
 	"cx-sx-dashboard-stats-panel-title": "Jou impak"
 }

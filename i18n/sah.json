@@ -282,9 +282,5 @@
 	"sx-block-template-adaptation-card-edit-button-label": "Тылбааһы тургутуу уонна уларытыы",
 	"sx-block-template-adaptation-card-edit-button-label-no-adapted-params": "Тылбааһы уларытыы",
 	"sx-block-template-adaptation-card-body-header-failure": "Маннык халыып $1 тылга суох эбит",
-	"cx-uls-relevant-languages-banner-text-single-missing": "Манна <span>$1</span> уо.д.а. суох",
-	"cx-uls-relevant-languages-banner-text-multiple-missing": "Манна <span>$1</span>, <span>$2</span> уо.д.а. суох",
-	"cx-uls-relevant-languages-panel-header": "Бу сирэйи тылбаастаа",
-	"cx-uls-relevant-languages-panel-message": "Бу сирэй баҕар Эн билэр тылларгынан суруллубут буолуон сөп. Аҕыйах мүнүүтэ иһигэр тылбаастыаххын сөп!",
 	"cx-uls-translate-page-quick-action-label": "Бу сирэйи тылбаастаа"
 }

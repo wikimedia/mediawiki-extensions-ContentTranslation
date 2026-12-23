@@ -15,9 +15,5 @@
 	"cx-campaign-contributionsmenu-myuploads": "pana mi",
 	"cx-campaign-contributionsmenu-myuploads-tooltip": "kulupu pi pana ijo sina",
 	"echo-category-title-cx": "ante toki",
-	"cx-uls-relevant-languages-banner-text-single-missing": "lipu ni la toki ni en toki ante li lon ala: <span>$1</span>",
-	"cx-uls-relevant-languages-banner-text-multiple-missing": "lipu ni la toki ni en toki ante li lon ala: <span>$1</span>, <span>$2</span>",
-	"cx-uls-relevant-languages-panel-header": "o ante e toki pi lipu ni",
-	"cx-uls-relevant-languages-panel-message": "lipu ni li lon ala toki ni. ken la sina sona e ona. sina ken pana e ante toki kepeken tenpo lili!",
 	"cx-uls-translate-page-quick-action-label": "o ante e toki pi lipu ni"
 }

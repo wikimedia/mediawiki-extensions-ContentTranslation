@@ -307,6 +307,5 @@
 	"sx-block-template-adaptation-card-title-placeholder": "Txantiloia",
 	"sx-block-template-adaptation-card-edit-button-label": "Berrikusi eta editatu itzulpena",
 	"sx-block-template-adaptation-card-edit-button-label-no-adapted-params": "Itzulpena aldatu",
-	"sx-block-template-adaptation-card-body-header-failure": "Txantiloi baliokidea ez dago erabilgarri $1 hizkuntzan",
-	"cx-uls-relevant-languages-panel-message": "Orrialde hau ezagutu ditzakezun hizkuntza batzuetan falta da. Ti-ta itzul ditzakezu!"
+	"sx-block-template-adaptation-card-body-header-failure": "Txantiloi baliokidea ez dago erabilgarri $1 hizkuntzan"
 }
