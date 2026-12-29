@@ -9,7 +9,7 @@
 namespace ContentTranslation\ActionApi;
 
 use MediaWiki\Api\ApiQueryBase;
-use MediaWiki\Deferred\LinksUpdate\LangLinksTable;
+use MediaWiki\DB\VirtualDomains;
 
 class ApiQueryLangLinksCount extends ApiQueryBase {
 	public function execute() {
@@ -17,7 +17,7 @@ class ApiQueryLangLinksCount extends ApiQueryBase {
 			return;
 		}
 
-		$this->setVirtualDomain( LangLinksTable::VIRTUAL_DOMAIN );
+		$this->setVirtualDomain( VirtualDomains::LINKS );
 
 		$this->addTables( 'langlinks' );
 		$this->addFields( [
